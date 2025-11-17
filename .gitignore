@@ -1,0 +1,19 @@
+# Python env
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Caches & data we DON'T want on GitHub
+wdi_cache/
+oxcgrt_cache/
+oxcgrt_daily.csv
+dataunesco_school_closures.xlsx.xlsx
+
+# Other big / local-only files
+investment_vs_education.png
+
+# OS cruft
+.DS_Store
+
+
